@@ -1,0 +1,11 @@
+:root {
+  --black: hsl(276, 7%, 30%);
+  --secondary:	#ea7ec3;
+  --hoverColor: #c71585;
+  --footer: #c71585;
+  --border: #c71585;
+}
+* {
+  font-family: "Helvetica", sans-serif;
+  scroll-behavior: smooth;
+}
